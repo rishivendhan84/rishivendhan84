@@ -16,7 +16,7 @@
 <!-- ════════════════ 3. CODE-BLOCK ABOUT ME ════════════════ -->
 ## 👨‍💻 About Me
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<!-- <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/> -->
 
 ```python
 class RishiVendhan:
@@ -118,13 +118,8 @@ class RishiVendhan:
 </div>
 
 <!-- ════════════════ 9. TROPHY WALL ════════════════ -->
-## 🏆 Trophy Wall
 
-<div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=rishivendhan84&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)
-
-</div>
 
 <!-- ════════════════ 10. WORK EXPERIENCE ════════════════ -->
 ## 💼 Work Experience
